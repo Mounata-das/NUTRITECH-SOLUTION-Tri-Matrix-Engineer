@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          /*header part*/
+      header {
+        background:rgb(3,104,25);
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+      }
+      .logo {
+        color: rgb(255,255,255);
+        font-size: 40px;
+        font-weight: 700;
+      }
+      .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 15px;
+      }
+      .nav-links a{
+       text-decoration: none;
+       color: white;
+       font-weight: bolder;
+      }
+      .nav-links a:hover{
+        text-decoration: none;
+        color: rgb(191,191,191);
+      }
+      *{
+        margin: 0px;
+      }
+      span{
+        color: yellow;
+      }
+      h1{
+        text-align: center;
+        color: steelblue;
+        margin-top: 50px;
+      }
+      label, input {
+        margin-bottom: 10px;
+        text-align: center;
+        
+      }
+    .total{
+      text-align: center;
+      margin-top: 20px;
+      margin-left: 500px;
+      margin-right: 500px;
+      padding: 25px;
+      font-size: larger;
+      background-color: antiquewhite;
+      border-radius: 20px;
+    }
+    #result{
+      color: red;
+    }
+    #category{
+      color: red;
+    }
+    img {
+     margin-left: 400px;
+
+    }
+    .description-list{
+      background-color: rgb(250, 238, 223);
+      margin-top: 50px;
+      margin-right: 300px;
+      padding: 30px;
+      border-radius: 20px;
+      
+      
+    }
+    li{
+      color: rgb(52, 52, 141);
+      font-weight: bolder;
+    }
+     footer{
+          background-color: rgb(3,104,25);
+          color:white;
+          text-align: center;
+          padding: 10px;
+          font-size: 15px;
+          width: 100%;
+         }
+         .Fname{
+          color: #f9fff8;
+         }
+    </style>
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+      <div class="logo">
+        NUTRITECH <span> SOLUTION</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+      <li><a href="Food_Carnival.html">Food Carnival</a></li>
+      <li><a href="Water.html">Water</a></li>
+      <li><a href="Calculation.html" style="background-color: white; color: rgb(122, 122, 195); ">Calculation </a></li>
+      <li><a href="Review.html">Review</a></li>
+      </ul>
+    </nav>
+  </header>
+  <h1>Calculate Your BMI</h1>
+  <div class="total">
+ <label>Weight (kg)</label><br>
+ <input type="number" id="weight" placeholder="Enter weight in kg"><br><br>
+
+ <label>Height (m)</label><br>
+ <input type="number" id="height" placeholder="Enter height in m"><br><br>
+
+ <input type="button" value="Calculate BMI" onclick="calculateBMI()">
+ <p>Your BMI: <span id="result">-----</span></p>
+ <p>Your BMI Category: <span id="category">-----</span></p>
+  </div>
+ <script>
+  function calculateBMI() {
+    let weight, height, bmi;
+    let name = "Krinika";
+    weight = document.getElementById("weight").value; //HTML -> JS
+    height = document.getElementById("height").value;
+
+    bmi = weight/(height**2);
+
+    //JS ->HTML
+    document.getElementById("result").innerText = bmi.toFixed(1);
+     
+    if(bmi < 18.5) {
+     document.getElementById("category").innerText = "Underweight";
+    }
+    else if(bmi >=18.5 && bmi <=24.9) {
+      document.getElementById("category").innerText = "Healthy Weight";
+    }
+        else if(bmi >=25.0 && bmi <=29.9) {
+      document.getElementById("category").innerText = "Overweight";
+    }
+    else {
+      document.getElementById("category").innerText = "Obesity";
+    }
+    
+  }
+ </script>
+ <img src="https://img.magnific.com/free-vector/tiny-women-near-obese-chart-scales-isolated-flat-vector-illustration-cartoon-female-characters-diet-using-weight-control-with-bmi-body-mass-index-medical-fitness-exercise-concept_74855-10177.jpg">
+ <ol>
+   <div class="description-list">
+  <li>Underweight (BMI <18.5) </li>
+  <dl>
+    Goal: Gain weight safely and build lean muscle mass.
+    <dd>🍽️Dietary Recommendations:
+    <dt>Caloric Surplus: Consume 300-500 calories more than your total daily energy expenditure (TDEE)</dt>
+    <dt>Protein-rich Foods: Focus on eggs, chicken, fish, lentils, cottage cheese, tofu, and nuts to support muscle growth.</dt>
+    <dt>Nutrient-Dense, High-Calorie Foods: Include almonds, cashews, peanut butter, dates, bananas, whole milk, oats, and healthy fats (like olive oil or ghee)</dt>
+    <dt>Frequent Meals: Eat 3 main balanced meals along with 2-3 calorie-dense snacks throughout the day.</dt>
+    </dd><br>
+    <dd>🏃‍♂️Lifestyle & Exercise
+    <dt>Strength Training: Focus on resistance training and weightlifting rather than excessive cardio to ensure weight gain comes from muscle, not just fat.</dt>
+    <dt>Avoid Liquids Before Meals: Drinking water right before meals can fill your stomach; drink fluids after eating instead.</dt>
+    <dt>Quality Sleep: Ensure 7-8 hours of sound sleep daily to support tissue repair and muscle building.</dt>
+    </dd>
+  </dl></div><br><br><br>
+  
+
+   <div class="description-list">
+  <dl>
+   <li>Healthy Weight (BMI 18.5-24.9)</li>
+   <dl>​Goal: Maintain current weight, metabolic health, and fitness levels.
+   <dd>​🍽️ Dietary Recommendations:
+   <dt>​Balanced Diet: Follow the plate method—fill half your plate with non-starchy vegetables and fruits, one-quarter with lean protein, and one-quarter with complex carbohydrates (brown rice, whole wheat, quinoa).</dt>
+   <dt>​High Fiber & Whole Foods: Include plenty of fresh vegetables, whole fruits, legumes, nuts, and seeds.</dt>
+   <dt>​Limit Processed Foods: Minimize refined sugar, sugary beverages, deep-fried items, and highly processed ultra-palatable foods.</dt>
+   <dt>​Hydration: Drink at least 2.5 to 3 liters of water daily.</dt>
+    </dd><br>
+   <dd>🏃‍♂️Lifestyle & Exercise
+   <dt>​Regular Physical Activity: Aim for at least 150 minutes of moderate aerobic exercise (brisk walking, cycling, swimming) per week.</dt>
+   <dt>​Stay Active: Incorporate movement into your routine—take stairs, walk during breaks, and avoid prolonged sitting.</dt>
+  </dd>
+  </dl></div><br><br><br>
+  
+
+  <div class="description-list">
+  <li>Overweight (BMI 25.0 – 29.9)</li>
+  <dl>​Goal: Reduce body fat systematically to reach a healthy BMI range.
+  <dd>​🍽️ Dietary Recommendations:
+  <dt>​Caloric Deficit: Consume 300–500 calories below your daily maintenance level.</dt>
+  <dt>​Switch to Complex Carbs: Replace white rice, refined flour, and sugar with oats, brown rice, whole-wheat bread, and millets.</dt>
+  <dt>​Higher Fiber & Lean Protein: Increase intake of vegetables, salads, cucumbers, fish, chicken breast, and lentils to promote satiety and keep you full longer.</dt>
+  <dt>​Control Added Fats & Sugars: Reduce cooking oils and eliminate soft drinks, pastries, and sweets.</dt>
+  </dd><br>
+  <dd>​🏃‍♂️ Lifestyle & Exercise:
+  <dt>Combined Cardio & Strength: Perform 30–45 minutes of daily cardio (brisk walking, jogging, cycling) alongside 2–3 sessions of strength training per week to preserve muscle while losing fat.</dt>
+  <dt>​Portion Control: Use smaller plates and pay attention to satiety cues.</dt>
+  <dt>​Consistent Sleep Schedule: Avoid late-night eating; finish dinner at least 2–3 hours before sleeping to optimize digestion and metabolism.</dt>
+  </dd>
+  </dl></div><br><br><br>
+  
+
+   <div class="description-list">
+  <li> Obesity (BMI ≥ 30.0)</li>
+  <dl>
+    ​Goal: Achieve sustainable weight loss to mitigate risks of cardiovascular diseases, diabetes, and metabolic disorders.
+    <dd>
+      ​🍽️ Dietary Recommendations:
+      <dt>​Structured Calorie Control: Follow a tailored calorie-restricted plan under professional supervision.</dt>
+      <dt>​Eliminate Processed Sugars & Junk Food: Completely avoid soda, fast food, bakery items, packaged snacks, and refined carbs.</dt>
+      <dt>​High-Volume, Low-Calorie Foods: Prioritize leafy greens, watery vegetables (cucumber, tomato), berries, clear soups, and light dals to feel full on fewer calories.</dt>
+      <dt>​Consider Time-Restricted Eating: Intermittent fasting (e.g., a 16:8 schedule) may be beneficial if approved by a doctor.</dt>
+    </dd><br>
+
+    <dd>
+      ​🏃‍♂️ Lifestyle & Exercise:
+      <dt>​Low-Impact Aerobic Exercise: Start with low-impact activities like brisk walking, water aerobics, or stationary cycling for 45–60 minutes daily to protect joints. Gradually increase intensity over time.</dt>
+      <dt>Stress Management: High stress increases cortisol levels, which promotes fat storage (especially abdominal fat). Practice mindfulness, yoga, or deep breathing exercises.</dt>
+      <dt>Track Progress: Keep a log of your daily food intake and aim for a daily step goal (e.g., 7,000–10,000 steps).</dt>
+    </dd>
+  </dl></div><br><br><br>
+  
+ </ol>
+  <footer>
+      <p class="Fname">CSM Project| Designed by Tri-Matrix Engineer</p>
+    </footer>
+</body>
+</html>

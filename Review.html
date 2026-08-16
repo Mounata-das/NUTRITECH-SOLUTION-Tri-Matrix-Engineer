@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+
+          /*header part*/
+      header {
+        background:rgb(3,104,25);
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+      }
+      .logo {
+        color: rgb(255,255,255);
+        font-size: 40px;
+        font-weight: 700;
+      }
+      .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 15px;
+      }
+      .nav-links a{
+       text-decoration: none;
+       color: white;
+       font-weight: bolder;
+      }
+
+      .nav-links a:hover{
+        text-decoration: none;
+        color: rgb(191,191,191);
+      }
+      *{
+        margin: 0px;
+      }
+
+      span{
+        color: yellow;
+      }
+      .mid {
+        color: rgb(14, 14, 107);
+        text-align: center;
+        margin-top: 50px;
+      }
+      .form{
+        margin-top: 20px;
+       margin-left: 300px;
+       margin-right: 300px;
+       margin-bottom: 50px;
+       background-color: rgb(239, 230, 216);
+
+      }
+      .inside{
+        margin: 30px;
+      }
+      .star{
+        color: red;
+      }
+      #ratingValue{
+        color: rgb(10, 10, 96);
+      }
+      label, input, textarea {
+        display: block;
+        margin-bottom: 10px;
+        padding: 5px;
+        width: 98%;
+        border: 0px;
+        border-left: 2px solid rgb(30,66,184);
+        border-radius: 5px;
+        background-color: whitesmoke;
+        outline: none;
+        accent-color: rgb(150,164,219);
+        transition: 0.5s;
+      }
+     input[type=radio], input[type=checkbox] {
+      display: inline;
+      width: auto;
+     }
+     input[type=submit], input[type=reset]{
+      display: inline;
+      width: 50%;
+      background-color: rgb(44,65,132);
+      color: white;
+      
+     }
+     .button {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      width: 100%;
+     }
+     footer{
+          background-color: rgb(3,104,25);
+          color:white;
+          text-align: center;
+          padding: 10px;
+          font-size: 15px;
+          width: 100%;
+         }
+         .Fname{
+          color: #f9fff8;
+         }
+    </style>
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+      <div class="logo">
+        NUTRITECH <span> SOLUTION</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+      <li><a href="Food_Carnival.html">Food Carnival</a></li>
+      <li><a href="Water.html">Water</a></li>
+      <li><a href="Calculation.html">Calculation</a></li>
+      <li><a href="Review.html" style="background-color: white; color: rgb(122, 122, 195); " >Review</a></li>
+      </ul>
+    </nav>
+  </header> 
+  <h1 class="mid">Give Your Opinion</h1>
+  <div class="form">
+  <form action="https://formspree.io/f/mojglwao" method="post">
+    <fieldset>
+      <div class="inside">
+        <legend>User Information</legend>
+        <label for="name">Name<span class="star">*</span></label>
+       <input type="text" id="name" name="name" placeholder="Mounata Das Kotha" required>
+       <label for="email">Email<span class="star">*</span></label>
+       <input type="email" id="email" name="email" placeholder="mounatadaskotha@gmail.com" required>
+       <label for="phone">Phone No</label>
+       <input type="tel" id="phone" name="phone" placeholder="01XZZZZZZZZ">
+       <label for="age">Age<span class="star">*</span></label>
+       <input type="number" id="age" name="age" required>
+       <label for="bmi">BMI<span class="star">*</span></label>
+       <input type="float number" id="bmi" name="bmi" required>
+       <label>Gender <span class="star">*</span></label>
+       <input type="radio" id="male" name="gender" value="male"> Male
+       <input type="radio" id="female" name="gender" value="female"> female
+       <label for="favourite-food">Favourite Food Types<span class="star">*</span></label>
+       <input type="checkbox" id="homemade" name="homemade" value="homemade food" >Homemade Food
+       <input type="checkbox" id="fast" name="fast" value="fast food" >Fast Food 
+       <input type="checkbox" id="street" name="street" value="street food" >Street Food
+       <input type="checkbox" id="sweet" name="sweet" value="sweet food">Sweet Food
+       <label for="address">Address</label>
+       <textarea name="address" id="address" rows="5" placeholder="e.g. house, road, city, country"></textarea>
+       <label for="ratings">Ratings <span id="ratingValue">1</span></label>
+       <input type="range" id="ratings" name="ratings" min="1" max="10" oninput="rating(this.value)">
+       <label for="review">Give Feedback</label>
+       <input type="text" id="review" name="review" >
+       <div class="button">
+        <input type="submit" value="Enter">
+        <input type="reset" value="Clear">
+        </div>
+      </div>
+      <script>
+        function rating(val){
+          document.getElementById('ratingValue').innerText = val;
+        }
+      </script>
+    </fieldset>
+  </form>
+  </div>
+  <footer>
+      <p class="Fname">CSM Project| Designed by Tri-Matrix Engineer</p>
+    </footer>
+</body>
+</html>

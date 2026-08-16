@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*header part*/
+        header {
+           background:rgb(3, 104, 25);
+         }
+         .navbar {
+          display: flex;
+          justify-content:space-between;
+          align-items: center;
+          padding: 15px 30px;
+
+         }
+        .logo { 
+           color:rgb(255, 255, 255);
+           font-size: 40px;
+           font-weight: 700;
+        }
+         .nav-links {
+           list-style: none;
+           display: flex;
+           gap: 15px;
+         }
+
+        .nav-links a {
+           text-decoration: none;
+           color: rgb(255, 242, 218);
+           font-weight: bolder;
+
+         }
+        .nav-links a:hover{
+           color: rgb(191, 191, 191);
+          }
+
+         *{
+            margin: 0px;
+         }
+         span{
+            color: yellow;
+         }
+
+        /*upper part*/
+         h1{
+            color: rgb(44, 44, 120);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        p{
+            color: rgb(41, 41, 91);
+        }
+
+        img{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        body{
+            background-image: url(Images/blue-water.jpg) ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9fff8;
+            overflow-x: hidden;
+        }
+         .container{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            width: 1000px;
+            margin: 40px auto;
+        }
+        .text{
+            display: flex;
+            flex-direction: column;
+            margin-left: 10px;
+         }
+
+        /*table part*/
+        table,th,td{
+            border: 4px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 12px;
+           
+        }
+       
+        table{
+            height: 250px;
+            width: 1000px;
+            margin-left: 100px;
+            margin-bottom: 20px;
+        }
+         td:hover{
+          background-color: rgb(61, 166, 208);
+        
+         }
+
+         /*middle text part under the table*/
+         .tds{
+            color: rgb(5, 126, 27);
+         }
+         .important{
+          display: flex;
+          align-items: flex-start;
+          gap: 20px;
+          text-align: left;
+          margin-left: 20px;
+          margin-right: 20px;
+          
+         }
+         .box {
+          display: flex;
+          flex-direction: column;
+         }
+         .ph{
+            background-color: blanchedalmond;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 15px;
+            margin-left: 20px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+
+         }
+
+        /*lower dtails part*/
+         .line{
+           margin-top: 1rem;
+           text-align: left;
+           background-color: rgb(90, 179, 179);
+           border-radius: 10px;
+           padding:10px ;
+           margin-right: 800px;
+           box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+         }
+         .lower{
+            margin-left: 20px;
+            margin-bottom: 15px;
+         }
+         footer {
+           background:rgb(3, 104, 25);
+           color:white;
+           text-align: center;
+           padding: 10px;
+           font-size: 15px;
+           width: 100%;
+         }
+         .Fname{
+          color: #f9fff8;
+         }
+         
+    </style>
+</head>
+<body>
+
+    <header>
+      <nav class="navbar">
+        <div class="logo"> NUTRITECH<span> SOLUTION</span></div>
+          <ul class="nav-links" >
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Food carnival.html"> Food Carnival</a></li>
+            <li><a href="water.html" style="background-color: white; color: rgb(122, 122, 195); " >Water</a></li>
+            <li><a href="calculation.html">Calculation</a></li>
+            <li><a href="Review.html">Review</a></li>
+          </ul>
+      </nav>
+    </header>
+
+
+
+    <div class="container">
+         <img src="Images/water.jpg" width="600px" height="200px" alt="Water">
+        <div class="text">
+         <h1>WATER</h1>
+    <p>Water, an essential, life-sustaining nutrient that acts as the primary building block of cells, making up about 60% 0f the average adult human body. It functions as a vital solvent and lubricant, transporting nutrients, flushing out waste and regulating core internal body temperature.</p>
+      </div>
+    </div><br>
+
+    <table align="center">
+        <tr style="background-color: rgb(2, 2, 58); color: white;">
+            <th>Water Sample</th><th>TDS (ppm)</th><th>Standard Range of TDS</th>
+            <th>pH</th><th>Standard Range of pH</th>
+        </tr>
+        <tr>
+            <td>Mum</td><td>40-60</td><td rowspan="7" text-align="center">50-150</td>
+            <td>6.9-7.2</td><td rowspan="7" text-align="center">6.5-8.5</td>      
+      </tr>
+      <tr>
+        <td>Kinley</td><td>30-50</td><td>6.8-7.2</td>
+      </tr>
+      <tr>
+        <td>Jibon</td><td>40-80</td><td>6.0-6.6</td>
+      </tr>
+      <tr>
+        <td>Fresh</td><td>50-70</td><td>6.8-7.1</td>
+      </tr>
+      <tr>
+        <td>Aquafina</td><td>10-20</td><td>6.5-7.0</td>
+      </tr>
+      <tr>
+        <td>Pran</td><td>50-90</td><td>6.7-7.0</td>
+      </tr>
+      <tr>
+        <td>Spa</td><td>70-120</td><td>7.2-7.6</td>
+      </tr>
+    </table>
+
+    <div class="important">
+      <div class="box">
+    
+      <h1 class="tds">WHY TDS IS IMPORTANT?</h1>
+      <p class="ph">TDS (Total Dissolved Solids) represents the total ammount of mobile charged ions, including 
+         minerals, salts or metals dissolved in a given volume of water. <br>
+         Knowing the TDS is essential because it ensures the water is free from dangerous heavy metals while 
+         retaing essential health minerals. It also determines the water taste and verifies if the brand has 
+         actually filtered it properly rather than just bottling regular tap water.
+      </p></div>
+      <div class="box">
+      <h1 class="tds">WHY pH IS IMPORTANT?</h1>
+      <p class="ph">pH is critical because it determines how acidic or alkaline the water is dirrectly affecting its taste,
+        safety and shelf-life. Balanced PH (around 6.5-8.5) ensures the water is not corrosive enough to leach 
+        chemicals from the plastic bottle or metalic components, while also providing a smooth refreshing taste 
+        instead of a sour or bitter flavour.   
+      </p>
+      </div>
+      </div>
+
+      <div class="lower">
+      <b style="color: rgb(0, 98, 41); font-size: larger;">Methods of Water Quality Control</b>
+      <ol style="color: rgb(47, 47, 99);">
+        
+      
+       <b><li><Summary style="cursor: pointer;">Physical Methods</Summary></li></b>
+       <details>
+        <div class="line">
+        <ul>
+          <li>Screening</li>
+          <li>Sedimentation (Clarification)</li>
+          <li>Filtration</li>
+          <li>Membrane Filtration</li>
+          <li>Aeration</li>
+        </ul>
+        </div>
+      </details>
+
+     <b><li><Summary style="cursor: pointer;">Chemical Methods</Summary></li></b>
+       <details>
+         <div class="line">
+          <ul>
+            <li>Coagulation and Flocculation</li>
+            <li>Disinfection</li>
+            <li>pH Adjustment</li>
+            <li>Ion Exchange</li>
+          </ul>
+         </div> 
+      </details>
+        
+     <b><li><Summery style="cursor: pointer;">Biological Methods</Summery></li></b>
+      <details>
+        <div class="line">
+          <ul>
+           <li>Activated Sludge Process</li>
+           <li>Trickling Filters</li>
+           <li>Bioremediation & Phytoremediation</li>
+          </ul>
+        </div>
+      </details>
+        
+     <b><li><Summary style="cursor: pointer;">Institutional & Source Water Control</Summary></li></b>
+       <details>
+         <div class="line"> 
+           <ul>
+            <li>Watershed Management</li>
+            <li>Effluent Standards & Monitoring</li>
+            <li>Regular Sampling</li>
+           </ul>
+         </div> 
+       </details>
+      </ol>
+      </div>
+
+      <footer>
+    <p class="Fname"> CSM Project | Designed by </p>
+  </footer>
+
+</body>
+</html>
